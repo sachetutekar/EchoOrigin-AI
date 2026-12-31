@@ -1,0 +1,38 @@
+[
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/cases.json.gz",
+    "bytes": 2765,
+    "sha256": "e8e68002df261a07f3680fa1caef846bc2bf20283f85287007f8bb99f1c1f1fb"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/dec30.json",
+    "bytes": 3234,
+    "sha256": "e0030a7f3fa711d46ce3d92f6c53b3b0d78eff3f297e6a118592e58abb7aced3"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/govinfo.json.gz",
+    "bytes": 10746,
+    "sha256": "22a286bddbecc61a441a95ef668f160fdb721aaa9362636cbba38428f9b11812"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/minilm.npz",
+    "bytes": 6285381,
+    "sha256": "0f9403807f85478a1155c31327ea000e03901b0c5e3a62ee891a0960af451994"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/register.json.gz",
+    "bytes": 4289628,
+    "sha256": "cc6c622b45df49d76227262b42025dd3da38ab598c6c413c1b6321382cb574c6"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/topics.json.gz",
+    "bytes": 1716852,
+    "sha256": "3a9798cfc707fce26a970f9602266c4af84e45ea21bea4820e9627536ddf4f81"
+  }
+]
